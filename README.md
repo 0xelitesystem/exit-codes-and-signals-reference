@@ -50,3 +50,7 @@ This is an independent project. It is not affiliated with or endorsed by Docker,
 ## License
 
 MIT. Copyright RBL Industries LLC 2026.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
